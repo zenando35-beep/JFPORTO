@@ -120,16 +120,16 @@
       },
       {
         "t": "Coventry City FC",
-        "v": 33,
+        "v": 38,
         "e": 0,
-        "d": 67,
-        "gm": 1.08,
-        "gs": 2.0,
-        "p1": 38,
-        "p2": 62,
-        "o25": 67,
-        "btts": 42,
-        "jogos_analisados": 12
+        "d": 62,
+        "gm": 1.15,
+        "gs": 1.85,
+        "p1": 40,
+        "p2": 60,
+        "o25": 62,
+        "btts": 38,
+        "jogos_analisados": 13
       },
       {
         "t": "Hull City AFC",
@@ -171,19 +171,6 @@
         "jogos_analisados": 12
       },
       {
-        "t": "Ipswich Town FC",
-        "v": 25,
-        "e": 25,
-        "d": 50,
-        "gm": 1.42,
-        "gs": 2.0,
-        "p1": 47,
-        "p2": 53,
-        "o25": 67,
-        "btts": 75,
-        "jogos_analisados": 12
-      },
-      {
         "t": "Nottingham Forest FC",
         "v": 25,
         "e": 25,
@@ -208,6 +195,19 @@
         "o25": 58,
         "btts": 58,
         "jogos_analisados": 12
+      },
+      {
+        "t": "Ipswich Town FC",
+        "v": 23,
+        "e": 23,
+        "d": 54,
+        "gm": 1.31,
+        "gs": 2.0,
+        "p1": 47,
+        "p2": 53,
+        "o25": 62,
+        "btts": 69,
+        "jogos_analisados": 13
       },
       {
         "t": "Sunderland AFC",
@@ -410,16 +410,16 @@
       },
       {
         "t": "RCD Espanyol de Barcelona",
-        "v": 31,
-        "e": 23,
-        "d": 46,
-        "gm": 1.08,
-        "gs": 1.08,
+        "v": 29,
+        "e": 29,
+        "d": 43,
+        "gm": 1.0,
+        "gs": 1.0,
         "p1": 50,
         "p2": 50,
-        "o25": 46,
-        "btts": 54,
-        "jogos_analisados": 13
+        "o25": 43,
+        "btts": 50,
+        "jogos_analisados": 14
       },
       {
         "t": "CA Osasuna",
@@ -436,16 +436,16 @@
       },
       {
         "t": "Getafe CF",
-        "v": 23,
-        "e": 23,
-        "d": 54,
-        "gm": 0.62,
-        "gs": 1.62,
+        "v": 21,
+        "e": 29,
+        "d": 50,
+        "gm": 0.57,
+        "gs": 1.5,
         "p1": 12,
         "p2": 88,
-        "o25": 38,
-        "btts": 31,
-        "jogos_analisados": 13
+        "o25": 36,
+        "btts": 29,
+        "jogos_analisados": 14
       },
       {
         "t": "RC Deportivo La Coruña",
@@ -821,16 +821,16 @@
       },
       {
         "t": "AC Milan",
-        "v": 67,
-        "e": 25,
+        "v": 69,
+        "e": 23,
         "d": 8,
-        "gm": 2.33,
-        "gs": 1.17,
-        "p1": 46,
-        "p2": 54,
-        "o25": 67,
-        "btts": 75,
-        "jogos_analisados": 12
+        "gm": 2.23,
+        "gs": 1.08,
+        "p1": 48,
+        "p2": 52,
+        "o25": 62,
+        "btts": 69,
+        "jogos_analisados": 13
       },
       {
         "t": "Frosinone Calcio",
@@ -859,19 +859,6 @@
         "jogos_analisados": 13
       },
       {
-        "t": "Cagliari Calcio",
-        "v": 42,
-        "e": 8,
-        "d": 50,
-        "gm": 0.83,
-        "gs": 1.42,
-        "p1": 60,
-        "p2": 40,
-        "o25": 33,
-        "btts": 33,
-        "jogos_analisados": 12
-      },
-      {
         "t": "Genoa CFC",
         "v": 38,
         "e": 8,
@@ -898,6 +885,32 @@
         "jogos_analisados": 13
       },
       {
+        "t": "Cagliari Calcio",
+        "v": 38,
+        "e": 8,
+        "d": 54,
+        "gm": 0.77,
+        "gs": 1.38,
+        "p1": 60,
+        "p2": 40,
+        "o25": 31,
+        "btts": 31,
+        "jogos_analisados": 13
+      },
+      {
+        "t": "Atalanta BC",
+        "v": 38,
+        "e": 23,
+        "d": 38,
+        "gm": 1.77,
+        "gs": 1.92,
+        "p1": 52,
+        "p2": 48,
+        "o25": 77,
+        "btts": 69,
+        "jogos_analisados": 13
+      },
+      {
         "t": "Bologna FC 1909",
         "v": 38,
         "e": 31,
@@ -909,19 +922,6 @@
         "o25": 46,
         "btts": 62,
         "jogos_analisados": 13
-      },
-      {
-        "t": "Atalanta BC",
-        "v": 33,
-        "e": 25,
-        "d": 42,
-        "gm": 1.75,
-        "gs": 2.0,
-        "p1": 48,
-        "p2": 52,
-        "o25": 75,
-        "btts": 67,
-        "jogos_analisados": 12
       },
       {
         "t": "Torino FC",
@@ -937,19 +937,6 @@
         "jogos_analisados": 13
       },
       {
-        "t": "US Lecce",
-        "v": 25,
-        "e": 8,
-        "d": 67,
-        "gm": 1.0,
-        "gs": 2.08,
-        "p1": 50,
-        "p2": 50,
-        "o25": 67,
-        "btts": 42,
-        "jogos_analisados": 12
-      },
-      {
         "t": "AC Monza",
         "v": 23,
         "e": 8,
@@ -960,6 +947,19 @@
         "p2": 60,
         "o25": 85,
         "btts": 69,
+        "jogos_analisados": 13
+      },
+      {
+        "t": "US Lecce",
+        "v": 23,
+        "e": 8,
+        "d": 69,
+        "gm": 1.0,
+        "gs": 2.08,
+        "p1": 54,
+        "p2": 46,
+        "o25": 69,
+        "btts": 46,
         "jogos_analisados": 13
       },
       {
@@ -1284,16 +1284,16 @@
       },
       {
         "t": "Sport Lisboa e Benfica",
-        "v": 82,
-        "e": 9,
-        "d": 9,
-        "gm": 2.73,
-        "gs": 0.91,
-        "p1": 30,
-        "p2": 70,
-        "o25": 82,
-        "btts": 55,
-        "jogos_analisados": 11
+        "v": 83,
+        "e": 8,
+        "d": 8,
+        "gm": 2.83,
+        "gs": 0.83,
+        "p1": 29,
+        "p2": 71,
+        "o25": 83,
+        "btts": 50,
+        "jogos_analisados": 12
       },
       {
         "t": "Sporting Clube de Portugal",
@@ -1362,16 +1362,16 @@
       },
       {
         "t": "Sporting Clube de Braga",
-        "v": 45,
-        "e": 18,
-        "d": 36,
-        "gm": 1.18,
+        "v": 42,
+        "e": 25,
+        "d": 33,
+        "gm": 1.17,
         "gs": 1.0,
-        "p1": 31,
-        "p2": 69,
-        "o25": 55,
-        "btts": 45,
-        "jogos_analisados": 11
+        "p1": 29,
+        "p2": 71,
+        "o25": 50,
+        "btts": 50,
+        "jogos_analisados": 12
       },
       {
         "t": "FC Alverca",
@@ -1414,16 +1414,16 @@
       },
       {
         "t": "FC Famalicão",
-        "v": 27,
-        "e": 36,
-        "d": 36,
-        "gm": 1.36,
-        "gs": 1.27,
+        "v": 25,
+        "e": 33,
+        "d": 42,
+        "gm": 1.25,
+        "gs": 1.5,
         "p1": 47,
         "p2": 53,
-        "o25": 55,
-        "btts": 45,
-        "jogos_analisados": 11
+        "o25": 58,
+        "btts": 42,
+        "jogos_analisados": 12
       },
       {
         "t": "CS Marítimo",
@@ -1440,16 +1440,16 @@
       },
       {
         "t": "Casa Pia AC",
-        "v": 18,
-        "e": 18,
-        "d": 64,
-        "gm": 0.55,
-        "gs": 1.82,
-        "p1": 50,
-        "p2": 50,
-        "o25": 27,
-        "btts": 27,
-        "jogos_analisados": 11
+        "v": 17,
+        "e": 25,
+        "d": 58,
+        "gm": 0.58,
+        "gs": 1.75,
+        "p1": 57,
+        "p2": 43,
+        "o25": 25,
+        "btts": 33,
+        "jogos_analisados": 12
       },
       {
         "t": "Vitória SC",
