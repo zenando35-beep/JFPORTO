@@ -42,16 +42,29 @@
       },
       {
         "t": "Liverpool FC",
-        "v": 54,
-        "e": 31,
-        "d": 15,
-        "gm": 1.62,
-        "gs": 0.92,
+        "v": 50,
+        "e": 29,
+        "d": 21,
+        "gm": 1.5,
+        "gs": 1.07,
         "p1": 43,
         "p2": 57,
-        "o25": 54,
-        "btts": 46,
-        "jogos_analisados": 13
+        "o25": 57,
+        "btts": 43,
+        "jogos_analisados": 14
+      },
+      {
+        "t": "Chelsea FC",
+        "v": 50,
+        "e": 7,
+        "d": 43,
+        "gm": 1.93,
+        "gs": 1.71,
+        "p1": 41,
+        "p2": 59,
+        "o25": 71,
+        "btts": 57,
+        "jogos_analisados": 14
       },
       {
         "t": "AFC Bournemouth",
@@ -64,19 +77,6 @@
         "p2": 35,
         "o25": 54,
         "btts": 54,
-        "jogos_analisados": 13
-      },
-      {
-        "t": "Chelsea FC",
-        "v": 46,
-        "e": 8,
-        "d": 46,
-        "gm": 1.85,
-        "gs": 1.85,
-        "p1": 42,
-        "p2": 58,
-        "o25": 69,
-        "btts": 62,
         "jogos_analisados": 13
       },
       {
@@ -345,16 +345,16 @@
       },
       {
         "t": "Real Racing Club de Santander",
-        "v": 43,
-        "e": 14,
-        "d": 43,
-        "gm": 1.64,
-        "gs": 2.36,
-        "p1": 52,
-        "p2": 48,
-        "o25": 86,
-        "btts": 71,
-        "jogos_analisados": 14
+        "v": 40,
+        "e": 13,
+        "d": 47,
+        "gm": 1.6,
+        "gs": 2.33,
+        "p1": 54,
+        "p2": 46,
+        "o25": 87,
+        "btts": 73,
+        "jogos_analisados": 15
       },
       {
         "t": "Athletic Club",
@@ -370,19 +370,6 @@
         "jogos_analisados": 13
       },
       {
-        "t": "Deportivo Alavés",
-        "v": 36,
-        "e": 29,
-        "d": 36,
-        "gm": 1.43,
-        "gs": 1.36,
-        "p1": 35,
-        "p2": 65,
-        "o25": 57,
-        "btts": 64,
-        "jogos_analisados": 14
-      },
-      {
         "t": "Villarreal CF",
         "v": 36,
         "e": 21,
@@ -394,6 +381,19 @@
         "o25": 64,
         "btts": 64,
         "jogos_analisados": 14
+      },
+      {
+        "t": "Deportivo Alavés",
+        "v": 33,
+        "e": 33,
+        "d": 33,
+        "gm": 1.47,
+        "gs": 1.4,
+        "p1": 36,
+        "p2": 64,
+        "o25": 60,
+        "btts": 67,
+        "jogos_analisados": 15
       },
       {
         "t": "Rayo Vallecano de Madrid",
@@ -409,19 +409,6 @@
         "jogos_analisados": 13
       },
       {
-        "t": "RCD Espanyol de Barcelona",
-        "v": 29,
-        "e": 29,
-        "d": 43,
-        "gm": 1.0,
-        "gs": 1.0,
-        "p1": 50,
-        "p2": 50,
-        "o25": 43,
-        "btts": 50,
-        "jogos_analisados": 14
-      },
-      {
         "t": "CA Osasuna",
         "v": 29,
         "e": 29,
@@ -435,6 +422,32 @@
         "jogos_analisados": 14
       },
       {
+        "t": "RCD Espanyol de Barcelona",
+        "v": 27,
+        "e": 33,
+        "d": 40,
+        "gm": 1.07,
+        "gs": 1.07,
+        "p1": 50,
+        "p2": 50,
+        "o25": 47,
+        "btts": 53,
+        "jogos_analisados": 15
+      },
+      {
+        "t": "RC Deportivo La Coruña",
+        "v": 27,
+        "e": 40,
+        "d": 33,
+        "gm": 1.27,
+        "gs": 1.53,
+        "p1": 42,
+        "p2": 58,
+        "o25": 47,
+        "btts": 80,
+        "jogos_analisados": 15
+      },
+      {
         "t": "Getafe CF",
         "v": 21,
         "e": 29,
@@ -445,19 +458,6 @@
         "p2": 88,
         "o25": 36,
         "btts": 29,
-        "jogos_analisados": 14
-      },
-      {
-        "t": "RC Deportivo La Coruña",
-        "v": 21,
-        "e": 43,
-        "d": 36,
-        "gm": 1.21,
-        "gs": 1.57,
-        "p1": 41,
-        "p2": 59,
-        "o25": 43,
-        "btts": 79,
         "jogos_analisados": 14
       },
       {
@@ -583,16 +583,16 @@
       },
       {
         "t": "FC Bayern München",
-        "v": 55,
-        "e": 45,
+        "v": 58,
+        "e": 42,
         "d": 0,
-        "gm": 2.73,
-        "gs": 0.91,
-        "p1": 43,
-        "p2": 57,
-        "o25": 73,
-        "btts": 73,
-        "jogos_analisados": 11
+        "gm": 2.58,
+        "gs": 0.83,
+        "p1": 45,
+        "p2": 55,
+        "o25": 67,
+        "btts": 67,
+        "jogos_analisados": 12
       },
       {
         "t": "SV Werder Bremen",
@@ -699,19 +699,6 @@
         "jogos_analisados": 11
       },
       {
-        "t": "SC Paderborn 07",
-        "v": 27,
-        "e": 36,
-        "d": 36,
-        "gm": 1.45,
-        "gs": 1.45,
-        "p1": 50,
-        "p2": 50,
-        "o25": 55,
-        "btts": 36,
-        "jogos_analisados": 11
-      },
-      {
         "t": "1. FC Köln",
         "v": 27,
         "e": 36,
@@ -723,6 +710,19 @@
         "o25": 55,
         "btts": 73,
         "jogos_analisados": 11
+      },
+      {
+        "t": "SC Paderborn 07",
+        "v": 25,
+        "e": 33,
+        "d": 42,
+        "gm": 1.33,
+        "gs": 1.42,
+        "p1": 50,
+        "p2": 50,
+        "o25": 50,
+        "btts": 33,
+        "jogos_analisados": 12
       },
       {
         "t": "Borussia Mönchengladbach",
@@ -795,16 +795,16 @@
       },
       {
         "t": "AS Roma",
-        "v": 77,
-        "e": 23,
-        "d": 0,
-        "gm": 3.08,
-        "gs": 0.85,
+        "v": 71,
+        "e": 21,
+        "d": 7,
+        "gm": 2.86,
+        "gs": 0.86,
         "p1": 48,
         "p2": 52,
-        "o25": 77,
-        "btts": 46,
-        "jogos_analisados": 13
+        "o25": 71,
+        "btts": 43,
+        "jogos_analisados": 14
       },
       {
         "t": "Como 1907",
@@ -859,6 +859,19 @@
         "jogos_analisados": 13
       },
       {
+        "t": "Bologna FC 1909",
+        "v": 43,
+        "e": 29,
+        "d": 29,
+        "gm": 1.29,
+        "gs": 1.07,
+        "p1": 39,
+        "p2": 61,
+        "o25": 43,
+        "btts": 57,
+        "jogos_analisados": 14
+      },
+      {
         "t": "Genoa CFC",
         "v": 38,
         "e": 8,
@@ -908,19 +921,6 @@
         "p2": 48,
         "o25": 77,
         "btts": 69,
-        "jogos_analisados": 13
-      },
-      {
-        "t": "Bologna FC 1909",
-        "v": 38,
-        "e": 31,
-        "d": 31,
-        "gm": 1.31,
-        "gs": 1.15,
-        "p1": 35,
-        "p2": 65,
-        "o25": 46,
-        "btts": 62,
         "jogos_analisados": 13
       },
       {
@@ -1033,16 +1033,16 @@
     "1ª Divisão": [
       {
         "t": "Paris Saint-Germain FC",
-        "v": 75,
-        "e": 17,
+        "v": 77,
+        "e": 15,
         "d": 8,
-        "gm": 2.25,
-        "gs": 1.0,
-        "p1": 33,
-        "p2": 67,
-        "o25": 67,
-        "btts": 67,
-        "jogos_analisados": 12
+        "gm": 2.23,
+        "gs": 0.92,
+        "p1": 38,
+        "p2": 62,
+        "o25": 62,
+        "btts": 62,
+        "jogos_analisados": 13
       },
       {
         "t": "Olympique de Marseille",
@@ -1189,16 +1189,16 @@
       },
       {
         "t": "Toulouse FC",
-        "v": 33,
-        "e": 42,
-        "d": 25,
-        "gm": 1.58,
-        "gs": 1.42,
+        "v": 31,
+        "e": 38,
+        "d": 31,
+        "gm": 1.46,
+        "gs": 1.46,
         "p1": 26,
         "p2": 74,
-        "o25": 58,
-        "btts": 58,
-        "jogos_analisados": 12
+        "o25": 54,
+        "btts": 54,
+        "jogos_analisados": 13
       },
       {
         "t": "AJ Auxerre",
@@ -1297,16 +1297,16 @@
       },
       {
         "t": "Sporting Clube de Portugal",
-        "v": 58,
-        "e": 25,
-        "d": 17,
-        "gm": 2.0,
-        "gs": 1.08,
-        "p1": 50,
-        "p2": 50,
-        "o25": 58,
-        "btts": 58,
-        "jogos_analisados": 12
+        "v": 62,
+        "e": 23,
+        "d": 15,
+        "gm": 2.08,
+        "gs": 1.15,
+        "p1": 48,
+        "p2": 52,
+        "o25": 62,
+        "btts": 62,
+        "jogos_analisados": 13
       },
       {
         "t": "CD Santa Clara",
@@ -1427,16 +1427,16 @@
       },
       {
         "t": "CS Marítimo",
-        "v": 18,
-        "e": 18,
-        "d": 64,
-        "gm": 0.91,
-        "gs": 2.09,
-        "p1": 30,
-        "p2": 70,
-        "o25": 73,
-        "btts": 64,
-        "jogos_analisados": 11
+        "v": 17,
+        "e": 17,
+        "d": 67,
+        "gm": 1.0,
+        "gs": 2.17,
+        "p1": 42,
+        "p2": 58,
+        "o25": 75,
+        "btts": 67,
+        "jogos_analisados": 12
       },
       {
         "t": "Casa Pia AC",
