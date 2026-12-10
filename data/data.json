@@ -370,30 +370,17 @@
         "jogos_analisados": 15
       },
       {
-        "t": "Rayo Vallecano de Madrid",
-        "v": 36,
-        "e": 21,
-        "d": 43,
-        "gm": 1.29,
-        "gs": 1.64,
-        "p1": 50,
-        "p2": 50,
-        "o25": 57,
-        "btts": 64,
-        "jogos_analisados": 14
-      },
-      {
         "t": "Athletic Club",
-        "v": 36,
-        "e": 36,
-        "d": 29,
-        "gm": 1.43,
-        "gs": 1.14,
-        "p1": 50,
-        "p2": 50,
-        "o25": 43,
-        "btts": 50,
-        "jogos_analisados": 14
+        "v": 40,
+        "e": 33,
+        "d": 27,
+        "gm": 1.67,
+        "gs": 1.07,
+        "p1": 48,
+        "p2": 52,
+        "o25": 47,
+        "btts": 47,
+        "jogos_analisados": 15
       },
       {
         "t": "Deportivo Alavés",
@@ -406,6 +393,19 @@
         "p2": 64,
         "o25": 60,
         "btts": 67,
+        "jogos_analisados": 15
+      },
+      {
+        "t": "Rayo Vallecano de Madrid",
+        "v": 33,
+        "e": 20,
+        "d": 47,
+        "gm": 1.2,
+        "gs": 1.87,
+        "p1": 50,
+        "p2": 50,
+        "o25": 60,
+        "btts": 60,
         "jogos_analisados": 15
       },
       {
@@ -1776,13 +1776,13 @@
         "v": 100,
         "e": 0,
         "d": 0,
-        "gm": 3.6,
-        "gs": 1.6,
-        "p1": 28,
-        "p2": 72,
+        "gm": 3.67,
+        "gs": 1.67,
+        "p1": 41,
+        "p2": 59,
         "o25": 100,
         "btts": 100,
-        "jogos_analisados": 5
+        "jogos_analisados": 6
       },
       {
         "t": "FC Barcelona",
@@ -1798,17 +1798,17 @@
         "jogos_analisados": 6
       },
       {
-        "t": "Liverpool FC",
-        "v": 80,
-        "e": 0,
-        "d": 20,
-        "gm": 3.4,
-        "gs": 2.0,
-        "p1": 47,
-        "p2": 53,
-        "o25": 100,
-        "btts": 80,
-        "jogos_analisados": 5
+        "t": "Borussia Dortmund",
+        "v": 67,
+        "e": 17,
+        "d": 17,
+        "gm": 1.67,
+        "gs": 1.17,
+        "p1": 10,
+        "p2": 90,
+        "o25": 67,
+        "btts": 83,
+        "jogos_analisados": 6
       },
       {
         "t": "Real Betis Balompié",
@@ -1821,6 +1821,19 @@
         "p2": 80,
         "o25": 50,
         "btts": 50,
+        "jogos_analisados": 6
+      },
+      {
+        "t": "Liverpool FC",
+        "v": 67,
+        "e": 0,
+        "d": 33,
+        "gm": 3.0,
+        "gs": 2.0,
+        "p1": 44,
+        "p2": 56,
+        "o25": 100,
+        "btts": 83,
         "jogos_analisados": 6
       },
       {
@@ -1850,45 +1863,6 @@
         "jogos_analisados": 6
       },
       {
-        "t": "FC Internazionale Milano",
-        "v": 60,
-        "e": 0,
-        "d": 40,
-        "gm": 2.0,
-        "gs": 1.2,
-        "p1": 30,
-        "p2": 70,
-        "o25": 60,
-        "btts": 40,
-        "jogos_analisados": 5
-      },
-      {
-        "t": "Borussia Dortmund",
-        "v": 60,
-        "e": 20,
-        "d": 20,
-        "gm": 1.6,
-        "gs": 1.2,
-        "p1": 12,
-        "p2": 88,
-        "o25": 60,
-        "btts": 80,
-        "jogos_analisados": 5
-      },
-      {
-        "t": "Arsenal FC",
-        "v": 60,
-        "e": 40,
-        "d": 0,
-        "gm": 1.8,
-        "gs": 0.8,
-        "p1": 44,
-        "p2": 56,
-        "o25": 60,
-        "btts": 60,
-        "jogos_analisados": 5
-      },
-      {
         "t": "Club Brugge KV",
         "v": 50,
         "e": 0,
@@ -1915,6 +1889,32 @@
         "jogos_analisados": 6
       },
       {
+        "t": "FC Internazionale Milano",
+        "v": 50,
+        "e": 0,
+        "d": 50,
+        "gm": 1.83,
+        "gs": 1.33,
+        "p1": 36,
+        "p2": 64,
+        "o25": 67,
+        "btts": 50,
+        "jogos_analisados": 6
+      },
+      {
+        "t": "FC Porto",
+        "v": 50,
+        "e": 0,
+        "d": 50,
+        "gm": 1.5,
+        "gs": 1.33,
+        "p1": 22,
+        "p2": 78,
+        "o25": 50,
+        "btts": 50,
+        "jogos_analisados": 6
+      },
+      {
         "t": "Manchester City FC",
         "v": 50,
         "e": 17,
@@ -1937,6 +1937,19 @@
         "p1": 46,
         "p2": 54,
         "o25": 83,
+        "btts": 67,
+        "jogos_analisados": 6
+      },
+      {
+        "t": "Arsenal FC",
+        "v": 50,
+        "e": 33,
+        "d": 17,
+        "gm": 1.83,
+        "gs": 1.33,
+        "p1": 55,
+        "p2": 45,
+        "o25": 67,
         "btts": 67,
         "jogos_analisados": 6
       },
@@ -1968,81 +1981,42 @@
       },
       {
         "t": "LASK Linz",
-        "v": 40,
-        "e": 0,
-        "d": 60,
+        "v": 33,
+        "e": 17,
+        "d": 50,
         "gm": 2.0,
         "gs": 2.0,
-        "p1": 40,
-        "p2": 60,
-        "o25": 60,
-        "btts": 40,
-        "jogos_analisados": 5
+        "p1": 33,
+        "p2": 67,
+        "o25": 67,
+        "btts": 50,
+        "jogos_analisados": 6
       },
       {
-        "t": "FC Porto",
-        "v": 40,
-        "e": 0,
-        "d": 60,
-        "gm": 1.4,
-        "gs": 1.4,
-        "p1": 29,
-        "p2": 71,
-        "o25": 40,
-        "btts": 40,
-        "jogos_analisados": 5
+        "t": "Lille OSC",
+        "v": 33,
+        "e": 17,
+        "d": 50,
+        "gm": 1.17,
+        "gs": 1.83,
+        "p1": 71,
+        "p2": 29,
+        "o25": 67,
+        "btts": 50,
+        "jogos_analisados": 6
       },
       {
         "t": "VfB Stuttgart",
-        "v": 40,
-        "e": 20,
-        "d": 40,
-        "gm": 1.4,
-        "gs": 1.2,
+        "v": 33,
+        "e": 17,
+        "d": 50,
+        "gm": 1.17,
+        "gs": 1.17,
         "p1": 71,
         "p2": 29,
-        "o25": 40,
-        "btts": 40,
-        "jogos_analisados": 5
-      },
-      {
-        "t": "Club Atlético de Madrid",
-        "v": 40,
-        "e": 20,
-        "d": 40,
-        "gm": 1.2,
-        "gs": 1.0,
-        "p1": 67,
-        "p2": 33,
-        "o25": 20,
-        "btts": 40,
-        "jogos_analisados": 5
-      },
-      {
-        "t": "Fenerbahçe SK",
-        "v": 40,
-        "e": 40,
-        "d": 20,
-        "gm": 1.4,
-        "gs": 2.2,
-        "p1": 43,
-        "p2": 57,
-        "o25": 60,
-        "btts": 60,
-        "jogos_analisados": 5
-      },
-      {
-        "t": "FK Bodø/Glimt",
-        "v": 40,
-        "e": 20,
-        "d": 40,
-        "gm": 1.0,
-        "gs": 1.8,
-        "p1": 20,
-        "p2": 80,
-        "o25": 40,
-        "btts": 20,
-        "jogos_analisados": 5
+        "o25": 33,
+        "btts": 33,
+        "jogos_analisados": 6
       },
       {
         "t": "Viking FK",
@@ -2058,6 +2032,19 @@
         "jogos_analisados": 6
       },
       {
+        "t": "Club Atlético de Madrid",
+        "v": 33,
+        "e": 33,
+        "d": 33,
+        "gm": 1.17,
+        "gs": 1.0,
+        "p1": 71,
+        "p2": 29,
+        "o25": 17,
+        "btts": 50,
+        "jogos_analisados": 6
+      },
+      {
         "t": "SSC Napoli",
         "v": 33,
         "e": 17,
@@ -2068,6 +2055,19 @@
         "p2": 50,
         "o25": 83,
         "btts": 83,
+        "jogos_analisados": 6
+      },
+      {
+        "t": "Fenerbahçe SK",
+        "v": 33,
+        "e": 50,
+        "d": 17,
+        "gm": 1.5,
+        "gs": 2.17,
+        "p1": 44,
+        "p2": 56,
+        "o25": 67,
+        "btts": 67,
         "jogos_analisados": 6
       },
       {
@@ -2097,6 +2097,19 @@
         "jogos_analisados": 6
       },
       {
+        "t": "FK Bodø/Glimt",
+        "v": 33,
+        "e": 17,
+        "d": 50,
+        "gm": 0.83,
+        "gs": 2.17,
+        "p1": 20,
+        "p2": 80,
+        "o25": 50,
+        "btts": 17,
+        "jogos_analisados": 6
+      },
+      {
         "t": "Manchester United FC",
         "v": 33,
         "e": 33,
@@ -2123,43 +2136,17 @@
         "jogos_analisados": 6
       },
       {
-        "t": "Lille OSC",
-        "v": 20,
-        "e": 20,
-        "d": 60,
-        "gm": 1.2,
-        "gs": 2.2,
-        "p1": 67,
-        "p2": 33,
-        "o25": 80,
-        "btts": 60,
-        "jogos_analisados": 5
-      },
-      {
-        "t": "PSV",
-        "v": 20,
-        "e": 20,
-        "d": 60,
-        "gm": 0.8,
-        "gs": 1.8,
-        "p1": 25,
-        "p2": 75,
-        "o25": 40,
-        "btts": 60,
-        "jogos_analisados": 5
-      },
-      {
         "t": "Racing Club de Lens",
-        "v": 20,
+        "v": 33,
         "e": 0,
-        "d": 80,
-        "gm": 1.0,
-        "gs": 3.8,
-        "p1": 0,
-        "p2": 100,
-        "o25": 80,
-        "btts": 60,
-        "jogos_analisados": 5
+        "d": 67,
+        "gm": 1.5,
+        "gs": 3.17,
+        "p1": 22,
+        "p2": 78,
+        "o25": 83,
+        "btts": 50,
+        "jogos_analisados": 6
       },
       {
         "t": "PAE AEK",
@@ -2197,6 +2184,19 @@
         "p1": 58,
         "p2": 42,
         "o25": 67,
+        "btts": 67,
+        "jogos_analisados": 6
+      },
+      {
+        "t": "PSV",
+        "v": 17,
+        "e": 33,
+        "d": 50,
+        "gm": 0.83,
+        "gs": 1.67,
+        "p1": 20,
+        "p2": 80,
+        "o25": 33,
         "btts": 67,
         "jogos_analisados": 6
       },
