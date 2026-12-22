@@ -54,19 +54,6 @@
         "jogos_analisados": 16
       },
       {
-        "t": "Chelsea FC",
-        "v": 47,
-        "e": 13,
-        "d": 40,
-        "gm": 2.0,
-        "gs": 1.8,
-        "p1": 40,
-        "p2": 60,
-        "o25": 73,
-        "btts": 60,
-        "jogos_analisados": 15
-      },
-      {
         "t": "Leeds United FC",
         "v": 44,
         "e": 38,
@@ -89,6 +76,19 @@
         "p1": 40,
         "p2": 60,
         "o25": 56,
+        "btts": 56,
+        "jogos_analisados": 16
+      },
+      {
+        "t": "Chelsea FC",
+        "v": 44,
+        "e": 12,
+        "d": 44,
+        "gm": 1.88,
+        "gs": 1.81,
+        "p1": 40,
+        "p2": 60,
+        "o25": 69,
         "btts": 56,
         "jogos_analisados": 16
       },
@@ -133,16 +133,16 @@
       },
       {
         "t": "Aston Villa FC",
-        "v": 33,
-        "e": 47,
-        "d": 20,
-        "gm": 1.8,
-        "gs": 1.53,
-        "p1": 41,
-        "p2": 59,
-        "o25": 67,
-        "btts": 60,
-        "jogos_analisados": 15
+        "v": 38,
+        "e": 44,
+        "d": 19,
+        "gm": 1.81,
+        "gs": 1.44,
+        "p1": 45,
+        "p2": 55,
+        "o25": 62,
+        "btts": 56,
+        "jogos_analisados": 16
       },
       {
         "t": "Coventry City FC",
@@ -306,16 +306,16 @@
       },
       {
         "t": "Real Betis Balompié",
-        "v": 56,
-        "e": 25,
-        "d": 19,
-        "gm": 1.75,
-        "gs": 1.44,
-        "p1": 43,
-        "p2": 57,
-        "o25": 38,
-        "btts": 56,
-        "jogos_analisados": 16
+        "v": 53,
+        "e": 24,
+        "d": 24,
+        "gm": 1.71,
+        "gs": 1.47,
+        "p1": 45,
+        "p2": 55,
+        "o25": 41,
+        "btts": 59,
+        "jogos_analisados": 17
       },
       {
         "t": "Sevilla FC",
@@ -358,16 +358,16 @@
       },
       {
         "t": "Athletic Club",
-        "v": 38,
-        "e": 38,
-        "d": 25,
-        "gm": 1.62,
+        "v": 41,
+        "e": 35,
+        "d": 24,
+        "gm": 1.65,
         "gs": 1.06,
-        "p1": 46,
-        "p2": 54,
-        "o25": 44,
-        "btts": 50,
-        "jogos_analisados": 16
+        "p1": 43,
+        "p2": 57,
+        "o25": 47,
+        "btts": 53,
+        "jogos_analisados": 17
       },
       {
         "t": "Deportivo Alavés",
@@ -1274,26 +1274,26 @@
         "v": 93,
         "e": 7,
         "d": 0,
-        "gm": 2.43,
-        "gs": 0.64,
-        "p1": 44,
-        "p2": 56,
-        "o25": 64,
-        "btts": 50,
-        "jogos_analisados": 14
+        "gm": 2.53,
+        "gs": 0.8,
+        "p1": 47,
+        "p2": 53,
+        "o25": 67,
+        "btts": 53,
+        "jogos_analisados": 15
       },
       {
         "t": "Sport Lisboa e Benfica",
-        "v": 86,
+        "v": 87,
         "e": 7,
         "d": 7,
-        "gm": 2.93,
-        "gs": 0.86,
-        "p1": 32,
-        "p2": 68,
-        "o25": 86,
-        "btts": 50,
-        "jogos_analisados": 14
+        "gm": 3.07,
+        "gs": 0.93,
+        "p1": 33,
+        "p2": 67,
+        "o25": 87,
+        "btts": 53,
+        "jogos_analisados": 15
       },
       {
         "t": "Sporting Clube de Portugal",
@@ -1401,16 +1401,16 @@
       },
       {
         "t": "FC Famalicão",
-        "v": 29,
-        "e": 36,
-        "d": 36,
-        "gm": 1.43,
-        "gs": 1.5,
-        "p1": 45,
-        "p2": 55,
-        "o25": 64,
-        "btts": 50,
-        "jogos_analisados": 14
+        "v": 27,
+        "e": 33,
+        "d": 40,
+        "gm": 1.53,
+        "gs": 1.67,
+        "p1": 43,
+        "p2": 57,
+        "o25": 67,
+        "btts": 53,
+        "jogos_analisados": 15
       },
       {
         "t": "Moreirense FC",
@@ -1424,19 +1424,6 @@
         "o25": 60,
         "btts": 60,
         "jogos_analisados": 15
-      },
-      {
-        "t": "Rio Ave FC",
-        "v": 21,
-        "e": 21,
-        "d": 57,
-        "gm": 0.93,
-        "gs": 1.93,
-        "p1": 54,
-        "p2": 46,
-        "o25": 57,
-        "btts": 36,
-        "jogos_analisados": 14
       },
       {
         "t": "Vitória SC",
@@ -1462,6 +1449,19 @@
         "p2": 73,
         "o25": 60,
         "btts": 73,
+        "jogos_analisados": 15
+      },
+      {
+        "t": "Rio Ave FC",
+        "v": 20,
+        "e": 20,
+        "d": 60,
+        "gm": 1.0,
+        "gs": 2.13,
+        "p1": 53,
+        "p2": 47,
+        "o25": 60,
+        "btts": 40,
         "jogos_analisados": 15
       },
       {
