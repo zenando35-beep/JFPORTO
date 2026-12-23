@@ -1297,16 +1297,29 @@
       },
       {
         "t": "Sporting Clube de Portugal",
-        "v": 64,
-        "e": 21,
-        "d": 14,
-        "gm": 2.21,
+        "v": 67,
+        "e": 20,
+        "d": 13,
+        "gm": 2.27,
         "gs": 1.07,
-        "p1": 42,
-        "p2": 58,
-        "o25": 64,
-        "btts": 57,
-        "jogos_analisados": 14
+        "p1": 38,
+        "p2": 62,
+        "o25": 67,
+        "btts": 60,
+        "jogos_analisados": 15
+      },
+      {
+        "t": "Sporting Clube de Braga",
+        "v": 47,
+        "e": 20,
+        "d": 33,
+        "gm": 1.47,
+        "gs": 1.27,
+        "p1": 32,
+        "p2": 68,
+        "o25": 60,
+        "btts": 60,
+        "jogos_analisados": 15
       },
       {
         "t": "Gil Vicente FC",
@@ -1335,32 +1348,6 @@
         "jogos_analisados": 15
       },
       {
-        "t": "Sporting Clube de Braga",
-        "v": 43,
-        "e": 21,
-        "d": 36,
-        "gm": 1.36,
-        "gs": 1.21,
-        "p1": 32,
-        "p2": 68,
-        "o25": 57,
-        "btts": 57,
-        "jogos_analisados": 14
-      },
-      {
-        "t": "Académico de Viseu FC",
-        "v": 43,
-        "e": 21,
-        "d": 36,
-        "gm": 1.29,
-        "gs": 1.36,
-        "p1": 39,
-        "p2": 61,
-        "o25": 64,
-        "btts": 64,
-        "jogos_analisados": 14
-      },
-      {
         "t": "FC Arouca",
         "v": 40,
         "e": 33,
@@ -1371,6 +1358,19 @@
         "p2": 47,
         "o25": 33,
         "btts": 40,
+        "jogos_analisados": 15
+      },
+      {
+        "t": "Académico de Viseu FC",
+        "v": 40,
+        "e": 20,
+        "d": 40,
+        "gm": 1.33,
+        "gs": 1.47,
+        "p1": 35,
+        "p2": 65,
+        "o25": 67,
+        "btts": 67,
         "jogos_analisados": 15
       },
       {
@@ -1492,16 +1492,16 @@
       },
       {
         "t": "GD Estoril Praia",
-        "v": 8,
-        "e": 23,
-        "d": 69,
-        "gm": 0.62,
-        "gs": 1.77,
-        "p1": 12,
-        "p2": 88,
-        "o25": 46,
-        "btts": 46,
-        "jogos_analisados": 13
+        "v": 7,
+        "e": 21,
+        "d": 71,
+        "gm": 0.64,
+        "gs": 1.86,
+        "p1": 22,
+        "p2": 78,
+        "o25": 50,
+        "btts": 50,
+        "jogos_analisados": 14
       }
     ]
   },
